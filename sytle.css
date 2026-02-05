@@ -1,0 +1,297 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{ 
+    padding-top: 80px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffedd7;
+    font-size: 16px;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.cabecalho{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background-color: #ffeecc;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.5);
+    z-index: 100;   
+}
+
+.interface-header{
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 4%;
+    height: 100%;
+}
+
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.logo img{
+    height: 100px;
+    width: auto;
+    display:block;
+    
+}
+
+nav ul{
+    list-style:none;
+    display: flex;
+    gap: 24px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 4px 0
+    
+}
+
+nav a:hover{
+    color: #368339;;
+    border-bottom: 2px solid  #368339;
+}
+
+.hero{
+    min-height: 100vh;
+    background-image: url(img/backgroud.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    border-bottom: 3px solid #ddd;
+    
+}
+
+.hero-content{
+    max-width: 600px;
+    color: #fff;
+    justify-content: center;
+    text-align: center;
+    margin-right: 30px;
+    margin-bottom: 20px;
+
+}
+
+.titulo{
+    font-size: 48px;
+    margin-top: -80px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    
+    
+}
+
+.subtitulo{
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    font-size: 25px;
+}
+
+.btn{
+    margin-top: 30px;
+    display:inline-block;
+    padding: 12px 30px;
+    background-color: #368339;
+    color: #fff;
+    text-decoration:none;
+    font-size: 20px;
+    border-radius:30px;
+    text-shadow: #333;
+}
+
+.btn:hover{
+    background-color: #112e12;
+}
+
+.interface-pets-adocao{
+    max-width: 100%;
+    display: flex;
+    margin:0 auto;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 4%;
+    font-size: 18px;
+    border-bottom: 3px solid #ddd;
+    color: #333;
+    font-weight: 500;
+    
+    
+}
+
+.frase-dog img{
+    max-width: 60px;
+    filter: invert(35%) sepia(75%) saturate(400%) hue-rotate(90deg);
+    padding: 0 8px;
+    vertical-align: middle;
+    margin-left: 150px;
+}
+
+.frase-cat img{
+    max-width: 60px;
+   filter: brightness(0) saturate(100%) invert(40%) sepia(85%)
+   saturate(1000%) hue-rotate(0deg)            brightness(100%) contrast(90%);
+   padding: 0 8px;
+   vertical-align: middle;
+}
+
+.frase-cat{
+    display: flex;
+    align-items: center;
+    margin-right: 200px;
+}
+
+.imagem{
+    display: block;
+    margin: 20px auto;
+    max-width: 200px;
+    width: 100%;
+    height: 250px;
+    border-radius: 10px;
+    object-fit: cover;
+    
+}
+
+.secao-cards{
+    padding: 40px 4%;
+    background-color: #ffedd7;
+    border-bottom: 3px solid #ddd;
+}
+
+.container-cards{
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.pet-card{
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 0 1 calc(25% - 30px);
+    min-width: 200px;
+}
+
+.pet-card h3{
+    margin-top: 15px;
+    color: #333;
+    font-size: 20px;
+}
+
+.pet-card p{
+    color: #666;
+    font-size: 14px;
+    margin: 8px 0 15px 0;
+}
+
+.btn-pet{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #368339;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-pet:hover{
+    background-color: #112e12;
+}
+
+.btn-pet-gato{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #cf5c0f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.btn-pet-gato:hover{
+    background-color: #6e3108;
+}
+
+
+.interface-sobre{
+    max-width: 100%;
+    margin: 40px;
+    padding: 30px;
+   text-align: center;
+}
+
+.sobre-nos h1{
+    font-size: 50px;
+}
+
+.sobre-nos{
+    font-size: 20px;
+    margin-top: 20px;
+    color: #333;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 6px rgba(0, 0, 0, 0.1);
+}
+
+.contato{
+    background-color: #ffeecc;
+    padding: 20px 0;
+    margin-top: 40px;
+    border-top: 3px solid #ddd;
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icone-redes img{
+    max-width: 40px;
+    height: 40px;
+    object-fit: contain;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.rodape {
+    background-color: #ffce6d;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    max-width: 100%;
+    margin-top: 10px;
+    height: 100px;
+    text-align: center;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.3);
+}
+.icone-redes li:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
